@@ -1,0 +1,858 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-D684057116"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-D684057116');
+</script>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Jewels Trove</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-rbsA2VBKQhggwzxH7pPCaAqO46MgnOM80zW1RWuH61DGLwZJEdK2Kadq2F9CUG65"
+      crossorigin="anonymous"
+    />
+    <link rel="stylesheet" href="./jquery-3.7.1.js" />
+    <script
+      src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"
+      integrity="sha512-v2CJ7UaYy4JwqLDIrZUI/4hqeoQieOmAZNXBeQyjo21dadnwR+8ZaIJVT8EE2iyI61OV8e6M8PP2/4hpQINQ/g=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    ></script>
+    <style>
+      .logonav {
+           object-fit: contain;
+           width: 200px;
+           height: 55px;
+         }
+   
+         .navbar-nav .nav-link:hover {
+           color: #72a0c1;
+         }
+         .navbar-nav .nav-link {
+           font-weight: bold;
+         }
+   
+         .navbar {
+           background-color: black;
+         }
+   
+         .origin {
+           font-style: oblique;
+           font-weight: 1200;
+           margin: 30px 0px;
+         }
+   
+         .card {
+           border: none;
+         }
+   
+         .card-link {
+           background-color: black;
+           color: aliceblue;
+           text-decoration: none;
+           padding: 10px 20px;
+           border-radius: 5px;
+           transition: all 0.3s ease;
+           margin-left: 16px;
+         }
+         .card-link:hover {
+           color: rgb(194, 19, 19);
+           background-color: white;
+           border: solid 2px black;
+         }
+         .cart {
+           color: black;
+           text-decoration: none;
+           padding: 10px 10px;
+           border-radius: 50%;
+           transition: all 0.3s ease;
+           /* margin-left: 10px; */
+           font-size: 25px;
+         }
+         .cardimg {
+           width: auto;
+           object-fit: contain;
+           height: 290px;
+           transition: transform 0.3s ease;
+         }
+         .cardimg:hover {
+           transform: scale(1.1);
+         }
+         .view-items {
+           background-color: black;
+           color: aliceblue;
+           text-decoration: none;
+           padding: 10px 20px;
+           transition: all 0.3s ease;
+           margin-left: 16px;
+         }
+         .view-items:hover {
+           color: rgb(194, 19, 19);
+           background-color: white;
+           border: solid 2px black;
+         }
+   
+         .foot {
+           background-color: black;
+           height: auto;
+         }
+   
+         .icons {
+           color: gainsboro;
+           font-size: 25px;
+         }
+         .hh55 {
+           color: white;
+           padding-top: 12px;
+           padding-left: 30px;
+         }
+         .lists {
+           color: gainsboro;
+           list-style: none;
+           font-size: 14px;
+           display: flex;
+           flex-direction: column;
+           gap: 10px;
+         }
+      .bbttnn{
+       background-color: black;
+       color: white;
+       border: black;
+       margin-left: 20px;
+       font-size: 18px;
+       font-weight: 600;
+       padding: 12px;
+   }
+      .bbttnn:hover{
+   
+       border: black 2px solid;
+       color: black;
+       background-color: white;
+       
+   }
+   </style>
+   <!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-D684057116"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-D684057116');
+</script>
+  </head>
+  <body>
+
+<!-- navbar -->
+    <nav class="navbar navbar-expand-lg bg-dark navbar-dark">
+        <div class="container">
+          <a class="navbar-brand" href="#">
+            <img
+              class="logonav"
+              src="./Screenshot_2024-04-06_143409-removebg-preview.png"
+              alt="Bootstrap"
+              width="19-"
+            />
+          </a>
+  
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarSupportedContent"
+            aria-controls="navbarSupportedContent"
+            aria-expanded="false"
+            aria-label="Toggle navigation"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="navbarSupportedContent">
+            <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+              <li class="nav-item px-4">
+                <a class="nav-link" aria-current="page" href="./index.html"
+                  >Home</a
+                >
+              </li>
+  
+              <li class="nav-item dropdown px-4">
+                <a
+                  class="nav-link dropdown-toggle "
+                  aria-current="page"
+                  href="#"
+                  role="button"
+                  data-bs-toggle="dropdown"
+                  aria-expanded="false"
+                >
+                  Products
+                </a>
+                <ul class="dropdown-menu">
+                  <li>
+                    <a class="dropdown-item" href="./original.html"
+                      >Original <br />
+                      Jewellery</a
+                    >
+                  </li>
+                  <hr />
+                  <li>
+                    <a class="dropdown-item" href="./semi-precious.html"
+                      >Semi-Precious <br />
+                      Jewellery</a
+                    >
+                  </li>
+                  <hr />
+                  <li>
+                    <a class="dropdown-item" href="./artificial.html"
+                      >Artificial <br />
+                      Jewellery
+                    </a>
+                  </li>
+                </ul>
+              </li>
+              <li class="nav-item dropdown px-4">
+                <a
+                  class="nav-link dropdown-toggle active"
+                  href="#"
+                  role="button"
+                  data-bs-toggle="dropdown"
+                  aria-expanded="false"
+                >
+                  Brands
+                </a>
+                <ul class="dropdown-menu">
+                  <li><a class="dropdown-item" href="./radiantglow.html">RadiantGlow </a></li>
+                  <hr />
+                  <li><a class="dropdown-item" href="./jewelstrove.html">JewelTrove </a></li>
+
+                </ul>
+              </li>
+  
+              <li class="nav-item px-4">
+                <a class="nav-link" href="./about-us.html">About us</a>
+              </li>
+  
+              <li class="nav-item px-4">
+                <a class="nav-link" href="./contact.html">Contact us</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+
+      <h1
+      class="h1 text-center my-4"
+      style="font-style: oblique; font-weight: 750"
+    >
+      Jewels Trove
+    </h1>
+<div class="container text-center my-2 ">
+    <button class=" bbttnn " id="original">Original Jewellery</button>
+    <button class="bbttnn " id="semi">Semi-Precious Jewellery</button>
+    <button class="bbttnn " id="artificial">Artificial Jewellery</button>
+</div>
+
+<br>
+    <section id="og" >
+      <h1
+      class="h3 text-center my-4"
+      style="font-style: oblique; font-weight: 650"
+    >
+      Original Jewellery By Jewels Trove
+    </h1>
+
+    <br>
+    
+    <div class="container text-center">
+      <div class="row gy-5">
+        <div class="col-sm-6 col-md-6 col-lg-4">
+          <div class="card image-item">
+            <div class="image-item">
+              <img
+                src="./IMG_3316_8930d808-4f2a-4b08-a57f-652005a9257a.jpg"
+                class="card-img-top img-fluid cardimg wgg"
+                style="background-color: white"
+                alt="..."
+              />
+            </div>
+            <div class="card-body">
+              <h5 class="card-title text-start h5">
+                Swirling - Spiral spell
+              </h5>
+              <p class="card-text text-start">Rs.4,500.00</p>
+            </div>
+            <div class="text-start">
+              <a href="#" class="card-link" type="button">Add to cart </a>
+              <a href="#" class="cart">
+                <i class="fa-solid fa-cart-shopping cart"></i
+              ></a>
+            </div>
+          </div>
+        </div>
+        <div class="col-sm-6 col-md-6 col-lg-4">
+          <div class="card image-item">
+            <div class="image-item">
+              <img
+                src="./IMG_1245aa_7fd4cdba-bfe2-4925-851a-723fa4a9e4fe.jpg"
+                class="card-img-top img-fluid cardimg wgg"
+                style="background-color: white"
+                alt="..."
+              />
+            </div>
+            <div class="card-body">
+              <h5 class="card-title text-start h5">
+                Dripping Grey Pearls
+
+              </h5>
+             
+              <p class="card-text text-start">Rs.12,100.00
+              </p>
+            </div>
+            <div class="text-start">
+              <a href="#" class="card-link" type="button">Add to cart </a>
+              <a href="#" class="cart">
+                <i class="fa-solid fa-cart-shopping cart"></i
+              ></a>
+            </div>
+          </div>
+        </div>
+        <div class="col-sm-6 col-md-6 col-lg-4">
+          <div class="card image-item">
+            <div class="image-item">
+              <img
+                src="./IMG_3283_d081c01c-9e6b-47e0-a4af-96e70c6313c4.jpg"
+                class="card-img-top img-fluid cardimg wgg"
+                style="background-color: white"
+                alt="..."
+              />
+            </div>
+            <div class="card-body">
+              <h5 class="card-title text-start h5">
+                Pendant - LS613
+              </h5>
+              <p class="card-text text-start">Rs.299.00</p>
+            </div>
+            <div class="text-start">
+              <a href="#" class="card-link" type="button">Add to cart </a>
+              <a href="#" class="cart">
+                <i class="fa-solid fa-cart-shopping cart"></i
+              ></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    
+    <br><br>
+    <div class="row gy-5">
+      <div class="col-sm-6 col-md-6 col-lg-4">
+        <div class="card image-item">
+          <div class="image-item">
+            <img
+              src="./IMG_9675_695a781d-8ba1-4cb2-9624-caf2875cb15f.jpg"
+              class="card-img-top img-fluid cardimg wgg"
+              style="background-color: white"
+              alt="..."
+            />
+          </div>
+          <div class="card-body">
+            <h5 class="card-title text-start h5">
+              Bangle - B505
+            </h5>
+            <p class="card-text text-start">Rs.2,500.00</p>
+          </div>
+          <div class="text-start">
+            <a href="#" class="card-link" type="button">Add to cart </a>
+            <a href="#" class="cart">
+              <i class="fa-solid fa-cart-shopping cart"></i
+            ></a>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-md-6 col-lg-4">
+        <div class="card image-item">
+          <div class="image-item">
+            <img
+              src="./IMG_0515.jpg"
+              class="card-img-top img-fluid cardimg wgg"
+              style="background-color: white"
+              alt="..."
+            />
+          </div>
+          <div class="card-body">
+            <h5 class="card-title text-start h5">
+             Ring - R680
+            </h5>
+           
+            <p class="card-text text-start">Rs.9,500.00
+            </p>
+          </div>
+          <div class="text-start">
+            <a href="#" class="card-link" type="button">Add to cart </a>
+            <a href="#" class="cart">
+              <i class="fa-solid fa-cart-shopping cart"></i
+            ></a>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-md-6 col-lg-4">
+        <div class="card image-item">
+          <div class="image-item">
+            <img
+              src="./IMG_8939.jpg"
+              class="card-img-top img-fluid cardimg wgg"
+              style="background-color: white"
+              alt="..."
+            />
+          </div>
+          <div class="card-body">
+            <h5 class="card-title text-start h5">
+              Bangle - B508
+            </h5>
+            <p class="card-text text-start">Rs.36,000.00</p>
+          </div>
+          <div class="text-start">
+            <a href="#" class="card-link" type="button">Add to cart </a>
+            <a href="#" class="cart">
+              <i class="fa-solid fa-cart-shopping cart"></i
+            ></a>
+          </div>
+        </div>
+      </div>
+    </div>
+    </div>
+    </section>
+
+    
+    <section id="sp" style="display: none">
+      <h1
+      class="h3 text-center my-4"
+      style="font-style: oblique; font-weight: 650"
+    >
+      Semi-Precious Jewellery By Jewels Trove
+    </h1>
+    <br> <div class="container text-center">
+      <div class="row gy-5">
+        <div class="col-sm-6 col-md-6 col-lg-4">
+          <div class="card image-item">
+            <div class="image-item">
+              <img
+                src="./IMG_2645.jpg"
+                class="card-img-top img-fluid cardimg wgg"
+                style="background-color: white"
+                alt="..."
+              />
+            </div>
+            <div class="card-body">
+              <h5 class="card-title text-start h5">
+                Bangle - B517
+              </h5>
+              <p class="card-text text-start">Rs.35,000.00</p>
+            </div>
+            <div class="text-start">
+              <a href="#" class="card-link" type="button">Add to cart </a>
+              <a href="#" class="cart">
+                <i class="fa-solid fa-cart-shopping cart"></i
+              ></a>
+            </div>
+          </div>
+        </div>
+        <div class="col-sm-6 col-md-6 col-lg-4">
+          <div class="card image-item">
+            <div class="image-item">
+              <img
+                src="./IMG_0549.jpg"
+                class="card-img-top img-fluid cardimg wgg"
+                style="background-color: white"
+                alt="..."
+              />
+            </div>
+            <div class="card-body">
+              <h5 class="card-title text-start h5">
+                Ring - R681
+
+              </h5>
+             
+              <p class="card-text text-start">Rs.8,500.00
+              </p>
+            </div>
+            <div class="text-start">
+              <a href="#" class="card-link" type="button">Add to cart </a>
+              <a href="#" class="cart">
+                <i class="fa-solid fa-cart-shopping cart"></i
+              ></a>
+            </div>
+          </div>
+        </div>
+        <div class="col-sm-6 col-md-6 col-lg-4">
+          <div class="card image-item">
+            <div class="image-item">
+              <img
+                src="./IMG_3283_d081c01c-9e6b-47e0-a4af-96e70c6313c4.jpg"
+                class="card-img-top img-fluid cardimg wgg"
+                style="background-color: white"
+                alt="..."
+              />
+            </div>
+            <div class="card-body">
+              <h5 class="card-title text-start h5">
+                Pendant - LS613
+              </h5>
+              <p class="card-text text-start">Rs.299.00</p>
+            </div>
+            <div class="text-start">
+              <a href="#" class="card-link" type="button">Add to cart </a>
+              <a href="#" class="cart">
+                <i class="fa-solid fa-cart-shopping cart"></i
+              ></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    
+    <br><br>
+    <div class="row gy-5">
+      <div class="col-sm-6 col-md-6 col-lg-4">
+        <div class="card image-item">
+          <div class="image-item">
+            <img
+              src="./juliastuds_1024x-removebg-preview.png"
+              class="card-img-top img-fluid cardimg wgg"
+              style="background-color: white"
+              alt="..."
+            />
+          </div>
+          <div class="card-body">
+            <h5 class="card-title text-start h5">
+              Julia Studs
+            </h5>
+            <p class="card-text text-start">Rs 1,399
+            </p>
+          </div>
+          <div class="text-start">
+            <a href="#" class="card-link" type="button">Add to cart </a>
+            <a href="#" class="cart">
+              <i class="fa-solid fa-cart-shopping cart"></i
+            ></a>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-md-6 col-lg-4">
+        <div class="card image-item">
+          <div class="image-item">
+            <img
+              src="./Fireworkstuds_1445x-removebg-preview.png"
+              class="card-img-top img-fluid cardimg wgg"
+              style="background-color: white"
+              alt="..."
+            />
+          </div>
+          <div class="card-body">
+            <h5 class="card-title text-start h5">
+              Firework Stud            </h5>
+           
+            <p class="card-text text-start">Rs 699
+
+            </p>
+          </div>
+          <div class="text-start">
+            <a href="#" class="card-link" type="button">Add to cart </a>
+            <a href="#" class="cart">
+              <i class="fa-solid fa-cart-shopping cart"></i
+            ></a>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-md-6 col-lg-4">
+        <div class="card image-item">
+          <div class="image-item">
+            <img
+              src="./IMG_8939.jpg"
+              class="card-img-top img-fluid cardimg wgg"
+              style="background-color: white"
+              alt="..."
+            />
+          </div>
+          <div class="card-body">
+            <h5 class="card-title text-start h5">
+              Bangle - B508
+            </h5>
+            <p class="card-text text-start">Rs.36,000.00</p>
+          </div>
+          <div class="text-start">
+            <a href="#" class="card-link" type="button">Add to cart </a>
+            <a href="#" class="cart">
+              <i class="fa-solid fa-cart-shopping cart"></i
+            ></a>
+          </div>
+        </div>
+      </div>
+    </div>
+    </div>
+    </section>
+
+  
+    <section id="art" style="display: none">
+      <h1
+      class="h3 text-center my-4"
+      style="font-style: oblique; font-weight: 650"
+    >
+      Artificial Jewellery By Jewels Trove
+    </h1>
+    <br> <div class="container text-center">
+      <div class="row gy-5">
+        <div class="col-sm-6 col-md-6 col-lg-4">
+          <div class="card image-item">
+            <div class="image-item">
+              <img
+                src="./sunshineringsAlitaAccessories_550x.jpg"
+                class="card-img-top img-fluid cardimg wgg"
+                style="background-color: white"
+                alt="..."
+              />
+            </div>
+            <div class="card-body">
+              <h5 class="card-title text-start h5">
+                Sunshine Ring
+              </h5>
+              <p class="card-text text-start">Rs.999.00</p>
+            </div>
+            <div class="text-start">
+              <a href="#" class="card-link" type="button">Add to cart </a>
+              <a href="#" class="cart">
+                <i class="fa-solid fa-cart-shopping cart"></i
+              ></a>
+            </div>
+          </div>
+        </div>
+        <div class="col-sm-6 col-md-6 col-lg-4">
+          <div class="card image-item">
+            <div class="image-item">
+              <img
+                src="./image_7353b4d4-c129-46ae-abb9-cf358d853ec2.jpg"
+                class="card-img-top img-fluid cardimg wgg"
+                style="background-color: white"
+                alt="..."
+              />
+            </div>
+            <div class="card-body">
+              <h5 class="card-title text-start h5">
+                Single Stone Ring
+
+              </h5>
+             
+              <p class="card-text text-start">Rs.850.00
+              </p>
+            </div>
+            <div class="text-start">
+              <a href="#" class="card-link" type="button">Add to cart </a>
+              <a href="#" class="cart">
+                <i class="fa-solid fa-cart-shopping cart"></i
+              ></a>
+            </div>
+          </div>
+        </div>
+        <div class="col-sm-6 col-md-6 col-lg-4">
+          <div class="card image-item">
+            <div class="image-item">
+              <img
+                src="./1_efb0a518-14cd-4d48-9857-0ed033c66c17.jpg"
+                class="card-img-top img-fluid cardimg wgg"
+                style="background-color: white"
+                alt="..."
+              />
+            </div>
+            <div class="card-body">
+              <h5 class="card-title text-start h5">
+                Gold Polish Stones Ring
+              </h5>
+              <p class="card-text text-start">Rs.1299.00</p>
+            </div>
+            <div class="text-start">
+              <a href="#" class="card-link" type="button">Add to cart </a>
+              <a href="#" class="cart">
+                <i class="fa-solid fa-cart-shopping cart"></i
+              ></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    
+    <br><br>
+    <div class="row gy-5">
+      <div class="col-sm-6 col-md-6 col-lg-4">
+        <div class="card image-item">
+          <div class="image-item">
+            <img
+              src="./Quadlinering_golden_AlitaAccessories2_550x (2).jpg"
+              class="card-img-top img-fluid cardimg wgg"
+              style="background-color: white"
+              alt="..."
+            />
+          </div>
+          <div class="card-body">
+            <h5 class="card-title text-start h5">
+              Quad Line Ring
+            </h5>
+            <p class="card-text text-start">Rs 1,099.00
+            </p>
+          </div>
+          <div class="text-start">
+            <a href="#" class="card-link" type="button">Add to cart </a>
+            <a href="#" class="cart">
+              <i class="fa-solid fa-cart-shopping cart"></i
+            ></a>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-md-6 col-lg-4">
+        <div class="card image-item">
+          <div class="image-item">
+            <img
+              src="./Monarchearrings_1024x.jpg"
+              class="card-img-top img-fluid cardimg wgg"
+              style="background-color: white"
+              alt="..."
+            />
+          </div>
+          <div class="card-body">
+            <h5 class="card-title text-start h5">
+              Monarch Earrings            </h5>
+           
+            <p class="card-text text-start">Rs 799
+
+
+            </p>
+          </div>
+          <div class="text-start">
+            <a href="#" class="card-link" type="button">Add to cart </a>
+            <a href="#" class="cart">
+              <i class="fa-solid fa-cart-shopping cart"></i
+            ></a>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-md-6 col-lg-4">
+        <div class="card image-item">
+          <div class="image-item">
+            <img
+              src="./AbeerEarrings1_1024x.jpg"
+              class="card-img-top img-fluid cardimg wgg"
+              style="background-color: white"
+              alt="..."
+            />
+          </div>
+          <div class="card-body">
+            <h5 class="card-title text-start h5">
+              Abeer Earrings (Maroon)
+                    </h5>
+            <p class="card-text text-start">Rs.1,599</p>
+          </div>
+          <div class="text-start">
+            <a href="#" class="card-link" type="button">Add to cart </a>
+            <a href="#" class="cart">
+              <i class="fa-solid fa-cart-shopping cart"></i
+            ></a>
+          </div>
+        </div>
+      </div>
+    </div>
+    </div>
+    </section>
+
+   <br><br><br>
+   <footer>
+    <div class="foot">
+      <div class="container">
+        <div class="row gx-7">
+          <div class="col-lg-4 col-md-4 col-sm-6">
+            <a class="navbar-brand" href="#">
+              <img
+                class="logonav"
+                src="./Screenshot_2024-04-06_143409-removebg-preview.png"
+                alt="Bootstrap"
+              />
+            </a>
+
+            <p style="color: gainsboro; width: 295px" class="h6 my-4">
+              Discover the allure of Pascal Imitation, your ultimate online
+              jewelry destination. We offer a dazzling array of exquisite,
+              high-quality jewelry pieces that effortlessly combine luxury
+              with affordability.
+            </p>
+            <div class="icons gx-4">
+              <i class="fa-brands fa-facebook mx-2"></i>
+              <i class="fa-brands fa-whatsapp mx-2"></i>
+              <i class="fa-brands fa-instagram mx-2"></i>
+            </div>
+          </div>
+          <div class="col-lg-4 col-md-4 col-sm-6">
+            <h1 class="h5 hh55">COMPANY</h1>
+            <ul class="lists">
+              <li>About Us</li>
+              <li>Contact Us</li>
+              <li>Tracking Order</li>
+              <li>Blog</li>
+              <li>Privacy Policy</li>
+              <li>Refund Policy</li>
+              <li>Terms & Conditions</li>
+            </ul>
+          </div>
+          <div class="col-lg-4 col-md-4 col-sm-6">
+            <h1 class="h5 hh55">CONTACT INFO</h1>
+            <ul class="lists my-3">
+              <li><i class="fa-solid fa-phone mx-2"></i>: 033342323298</li>
+              <li>
+                <i class="fa-solid fa-envelope mx-2"></i>:
+                @pascalimitationgmail.com
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <p
+          class="text-center"
+          style="color: rgb(193, 192, 192); padding-bottom: 10px"
+        >
+          Copyright © Pascal-Imitation.com All Right Reserved 2024
+        </p>
+      </div>
+    </div>
+  </footer>
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-kenU1KFdBIe4zVF0s0G1M5b4hcpxyD9F7jL+jjXkk+Q2h455rYXK/7HAuoJl+0I4"
+      crossorigin="anonymous"
+    ></script>
+
+    <!-- jquery -->
+    <script>
+      $(document).ready(function () {
+        $("#original").click(function () {
+          $("#og").show();
+          $("#art").hide();
+          $("#sp").hide();
+         
+        });
+
+        $("#semi").click(function () {
+          $("#sp").show();
+          $("#og").hide();
+          $("#art").hide();
+        });
+
+        $("#artificial").click(function () {
+          $("#art").show();
+          $("#og").hide();
+          $("#sp").hide();
+        });
+
+      });
+    </script>
+  </body>
+</html>

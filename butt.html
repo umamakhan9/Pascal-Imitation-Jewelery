@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="main.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <title>jQuery Toggle Mode Example</title>
+  <style>
+
+body {
+    margin: 0;
+  
+   
+    background-color: #ffffff; 
+  }
+  
+
+  .toggle-switch {
+    display: inline-block;
+    position: relative;
+    width: 80px; 
+    height: 34px;
+    overflow: hidden; 
+  }
+  
+
+  .toggle-switch input {
+    display: none;
+  }
+  
+
+  .slider {
+    position: absolute;
+    cursor: pointer;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: #b3b0b0;
+    border-radius: 34px;
+    transition: 0.4s;
+  }
+  
+
+  .slider:before {
+    content: "";
+    position: absolute;
+    height: 26px;
+    width: 26px;
+    left: 4px;
+    bottom: 4px;
+    background-color: rgb(7, 7, 7); 
+    border-radius: 50%;
+    transition: 0.4s;
+  }
+  
+
+  .toggle-switch input:checked + .slider {
+    background-color: #f5f382; 
+  }
+
+  .toggle-switch input:checked + .slider:before {
+    transform: translateX(46px); 
+  }
+  
+
+  .mode-icon {
+    
+    position: absolute;
+    height: 100%;
+    width: 80px;
+    top: 0;
+    left: 0;
+    transition: transform 0.4s;
+  }
+  
+
+  .sun-icon,
+  .moon-icon {
+    font-size: 24px; 
+    transition: opacity 0.4s;
+    position: absolute;
+    top: 4px;
+    opacity: 0; 
+  }
+
+  .moon-icon {
+    right: 4px;
+  }
+  
+
+  .visible {
+    opacity: 1;
+  }
+  
+
+  .sun-icon {
+    left: -18px;
+  }
+
+  
+  </style>
+</head>
+<body>
+  <label class="toggle-switch">
+    <input type="checkbox">
+    <span class="slider"></span>
+    <span class="mode-icon">
+      <i class="fas fa-sun sun-icon"></i>
+      <i class="fas fa-moon moon-icon"></i>
+    </span>
+  </label>
+<script>
+    (function ($) {
+        $.fn.toggleSwitch = function () {
+            return this.each(function () {
+                const $toggleSwitch = $(this);
+                const $slider = $toggleSwitch.find('.slider');
+                const $modeIcon = $toggleSwitch.find('.mode-icon');
+                const $sunIcon = $toggleSwitch.find('.sun-icon');
+                const $moonIcon = $toggleSwitch.find('.moon-icon');
+    
+                const updateUI = () => {
+                    const isChecked = $toggleSwitch.find('input[type="checkbox"]').prop('checked');
+                    const backgroundColor = isChecked ? '#f5f382' : '#3d78c5';
+                    const bodyColor = isChecked ? '#ffffff' : '#050505';
+                    const iconPosition = isChecked ? '26px' : '0';
+    
+                    $slider.css('background-color', backgroundColor);
+                    $('body').css('background-color', bodyColor);
+                    $modeIcon.css('transform', `translateX(${iconPosition})`);
+                    $sunIcon.toggleClass('visible', isChecked);
+                    $moonIcon.toggleClass('visible', !isChecked);
+                };
+    
+                updateUI(); 
+    
+                $toggleSwitch.find('input[type="checkbox"]').on('change', updateUI);
+                $toggleSwitch.find('input[type="checkbox"]').on('keydown', function (event) {
+                    if (event.key === 'Enter') {
+                        $toggleSwitch.find('input[type="checkbox"]').trigger('change');
+                    }
+                });
+            });
+        };
+    }(jQuery));
+    
+    $('.toggle-switch').toggleSwitch(); 
+    
+</script>
+  <script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-1VDDWMRSTH');
+</script>
+</body>
+</html>
